@@ -55,14 +55,6 @@ I'm a full-stack developer with **15+ years of experience**, working at **Thrive
   <img src="https://img.shields.io/badge/Obsidian-7C3AED?style=for-the-badge&logo=obsidian&logoColor=white" alt="Obsidian" />
 </p>
 
-## GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.hackclub.dev/api?username=aslamdoctor&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" height="170" />
-  &nbsp;&nbsp;
-  <img src="https://github-readme-stats.hackclub.dev/api/top-langs/?username=aslamdoctor&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="170" />
-</p>
-
 ## Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
