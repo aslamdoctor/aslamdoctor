@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&height=40&lines=WordPress+Core+Contributor;Full-Stack+Developer;Plugin+Author+%C2%B7+20%2C000%2B+installs" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&height=40&lines=WordPress+Core+Contributor;Full-Stack+Developer;Plugin+Author" alt="Typing SVG" />
   </a>
 </p>
 
@@ -58,9 +58,9 @@ I'm a full-stack developer with **15+ years of experience**, working at **Thrive
 ## GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=aslamdoctor&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" height="170" />
+  <img src="https://github-readme-stats.hackclub.dev/api?username=aslamdoctor&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" height="170" />
   &nbsp;&nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aslamdoctor&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="170" />
+  <img src="https://github-readme-stats.hackclub.dev/api/top-langs/?username=aslamdoctor&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="170" />
 </p>
 
 ## Latest Blog Posts
