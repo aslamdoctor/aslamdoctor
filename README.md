@@ -58,9 +58,11 @@ I'm a full-stack developer with **15+ years of experience**, working at **Thrive
 ## Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
-- [WordPress Abilities API: A Complete Guide with Usage Examples](https://www.aslamdoctor.com/wordpress-abilities-api-a-complete-guide-with-usage-examples/)
-- [12 Proven Techniques to Save Tokens in Claude Code](https://www.aslamdoctor.com/12-proven-techniques-to-save-tokens-in-claude-code/)
-- [A Friendly Guide to Agents and Sub-Agents in Claude Code](https://www.aslamdoctor.com/a-friendly-guide-to-agents-and-sub-agents-in-claude-code/)
+- [5 WooCommerce Sorting Mistakes That Quietly Cost You Sales](https://aslamdoctor.com/5-woocommerce-sorting-mistakes-that-quietly-cost-you-sales/)
+- [WordPress Abilities API: A Complete Guide with Usage Examples](https://aslamdoctor.com/wordpress-abilities-api-a-complete-guide-with-usage-examples/)
+- [12 Proven Techniques to Save Tokens in Claude Code](https://aslamdoctor.com/12-proven-techniques-to-save-tokens-in-claude-code/)
+- [A Friendly Guide to Agents and Sub-Agents in Claude Code](https://aslamdoctor.com/a-friendly-guide-to-agents-and-sub-agents-in-claude-code/)
+- [My Favourite Tool to End Information Overload](https://aslamdoctor.com/my-favourite-tool-to-end-information-overload/)
 <!-- BLOG-POST-LIST:END -->
 
 [**Read more articles →**](https://www.aslamdoctor.com/articles/)
