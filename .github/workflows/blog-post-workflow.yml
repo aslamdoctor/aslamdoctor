@@ -1,16 +1,23 @@
-name: Latest blog post workflow
+name: Latest blog posts
+
 on:
   schedule:
-    # Runs every hour
-    - cron: '0 * * * *'
+    # Runs once a day at 03:00 UTC
+    - cron: "0 3 * * *"
   workflow_dispatch:
+
+permissions:
+  contents: write
 
 jobs:
   update-readme-with-blog:
-    name: Update this repo's README with latest blog posts
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v2
-      - uses: gautamkrishnar/blog-post-workflow@master
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Pull latest posts from aslamdoctor.com
+        uses: gautamkrishnar/blog-post-workflow@v1
         with:
-          feed_list: 'https://aslamdoctor.com/feed.xml'
+          feed_list: "https://www.aslamdoctor.com/feed/"
+          max_post_count: 5
+          commit_message: "Update latest blog posts"
